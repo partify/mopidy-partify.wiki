@@ -6,7 +6,7 @@ The voting protocol is implemented over a vanilla websocket, and is identified o
 + user(s) connect(s)
 + user(s) vote
 + vote(s) are broadcast to all other users
-+ backend determines when a vote affects the `tracklist`, and modifies it
++ backend determines when a vote affects the [tracklist](https://docs.mopidy.com/en/latest/api/core/#mopidy.core.TracklistController), and modifies it
 
 ## Initial Message
 
